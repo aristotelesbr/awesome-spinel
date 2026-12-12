@@ -163,6 +163,7 @@ Gems ported to Spinel and native packages for `spin`.
 - [spinel-differential-fuzzer](https://github.com/fc-anjos/spinel-differential-fuzzer) - Differential fuzzer against CRuby that surfaces silent miscompiles.
 - [asdf-spinel](https://github.com/jockofcode/asdf-spinel) - asdf plugin to install Spinel.
 - [app_bundler](https://github.com/jockofcode/app_bundler) - Packages a compiled binary into a macOS `.app` bundle.
+- [rubocop-spinelable](https://github.com/minishibakobo/rubocop-spinelable) - RuboCop plugin that reports, at its line, the Ruby code Spinel refuses to compile.
 
 ## Bridges and experiments
 
