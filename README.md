@@ -176,6 +176,7 @@ Gems ported to Spinel and native packages for `spin`.
 - [s245](https://github.com/luccafort/s245) - Port Ruby methods to Go by chaining Spinel (Ruby to C) and ccgo (C to Go).
 - [RubyOS](https://github.com/Largo/rubyos) - Small x86-64 operating system in Ruby: a Spinel-compiled kernel with a graphical desktop and apps, plus Fluxpinel for Ruby typed at run time. [Browser demo](https://largo.github.io/rubyos/).
 - [spinel-mrbgem](https://github.com/minishibakobo/spinel-mrbgem) - Packs Ruby methods compiled by Spinel as a PicoRuby mrbgem, so they run as native code inside PicoRuby firmware.
+- [picoruby-multicore](https://github.com/minishibakobo/picoruby-multicore) - Runs Ruby methods compiled by Spinel on the second core of an ESP32-S3 or RP2350, called from PicoRuby.
 
 ## Learning
 
