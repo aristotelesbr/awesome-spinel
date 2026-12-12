@@ -171,6 +171,7 @@ Gems ported to Spinel and native packages for `spin`.
 - [spinel-ebpf](https://github.com/yuskesh/spinel-ebpf) - Write eBPF programs in Ruby; eligible methods compile to `.bpf.c`, the rest stays native.
 - [spinel_native](https://github.com/khasinski/spinel_native) - Compile individual Ruby methods to native code from inside CRuby.
 - [s245](https://github.com/luccafort/s245) - Port Ruby methods to Go by chaining Spinel (Ruby to C) and ccgo (C to Go).
+- [RubyOS](https://github.com/Largo/rubyos) - Small x86-64 operating system in Ruby: a Spinel-compiled kernel with a graphical desktop and apps, plus Fluxpinel for Ruby typed at run time. [Browser demo](https://largo.github.io/rubyos/).
 
 ## Learning
 
