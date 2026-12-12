@@ -152,6 +152,7 @@ Gems ported to Spinel and native packages for `spin`.
   - [spinel-webauthn](https://github.com/Sology/spinel-webauthn) - webauthn.
   - [bcrypt-spinel](https://github.com/snails-rb/bcrypt-spinel) - OpenBSD bcrypt().
   - [spinel-aws-sdk-core](https://github.com/aristotelesbr/spinel-aws-sdk-core) - aws-sdk-core, with sigv4, eventstream and SSM siblings.
+  - [spinel-jwt](https://github.com/ken3ypa/spinel-jwt) - JSON Web Token (RFC 7519) signing, verification, and claim validation (HS/RS/PS/ES).
 - **Standard library surface**
   - [spinelkit](https://github.com/OriPekelman/spinelkit) - JSON, Git and Log shims for AOT-compiled apps.
 
