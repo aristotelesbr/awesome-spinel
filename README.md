@@ -128,6 +128,7 @@
 - [spinel-bundler-audit](https://github.com/aristotelesbr/spinel-bundler-audit) - Standalone alternative to bundler-audit.
 - [laburos](https://github.com/gramos/laburos) - Job finder that runs on a Raspberry Pi and sends e-mail reports.
 - [nix_utils](https://github.com/jockofcode/nix_utils) - Unix utilities rewritten in Ruby for Spinel.
+- [spinel-xlsx](https://github.com/ken3ypa/spinel-xlsx) - Pure-Ruby Excel (.xlsx) library and single-binary CLI (inspect, diff, textconv, convert, audit) with zero external C dependencies.
 
 ## Libraries
 
