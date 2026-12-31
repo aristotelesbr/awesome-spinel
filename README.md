@@ -105,11 +105,14 @@
 - [Scroll Merchant](https://github.com/jockofcode/scroll_merchant) - Mouse-wheel shop management game.
 - [Word Storm](https://github.com/jockofcode/word_storm) - Typing game with a bundled font.
 - [Feed the Fish](https://github.com/jockofcode/feed_the_fish) - Small SDL example game.
+- [spin-shogi](https://github.com/rubyspins/spin-shogi) - Generates legal shogi moves and reads SFEN positions and USI moves.
+- [spin-top](https://github.com/rubyspins/spin-top) - Builds 2D and low-poly 3D games from Ruby.
 
 ## Audio and hardware
 
 - [SPMS-1](https://github.com/risgk/midi_synthesizer_spms1) - MIDI synthesizer for the Raspberry Pi Pico 2 (and in the browser).
 - [spinel-sonic-lab](https://github.com/tackaaaada/spinel-sonic-lab) - Compose in Spinel-compiled Ruby, schedule in Rust, play live through SuperCollider.
+- [spin-esp32](https://github.com/rubyspins/spin-esp32) - Builds ESP32-S3 firmware from Ruby using Spinel and the Arduino ESP32 core.
 
 ## Web frameworks and servers
 
@@ -125,6 +128,7 @@
 - [Roundhouse](https://github.com/rubys/roundhouse) - Transpiles Rails applications to plain Ruby that Spinel compiles; Campfire passes its own test suite under Spinel.
 - [spinel-mastodon-streaming](https://github.com/rubys/spinel-mastodon-streaming) - Mastodon's streaming server as one static binary, replacing the Node process.
 - [discourse-spinel](https://github.com/sam-saffron-jarvis/discourse-spinel) - Work-in-progress, read-only Discourse extraction compiled with Spinel.
+- [Spin Road](https://github.com/rubyspins/spin-road) - Web framework with typed routes, compiled templates, sessions and a native HTTP server.
 
 ## Applications and command-line tools
 
@@ -136,6 +140,8 @@
 - [nix_utils](https://github.com/jockofcode/nix_utils) - Unix utilities rewritten in Ruby for Spinel.
 - [spinel-xlsx](https://github.com/ken3ypa/spinel-xlsx) - Pure-Ruby Excel (.xlsx) library and single-binary CLI (inspect, diff, textconv, convert, audit) with zero external C dependencies.
 - [Spin Campfire](https://github.com/rubyspins/spin-campfire) - Port of ONCE Campfire with live chat, file sharing and support for existing Rails Campfire SQLite data.
+- [Telethon.rb](https://github.com/shogi-dojo/telethon.rb) - Telegram client with a standalone native tg command for messages, chats and file transfers.
+- [spindle](https://github.com/rubyspins/spin-dle) - Runs a Procfile of application servers, workers and development tools.
 
 ## Libraries
 
@@ -145,6 +151,9 @@ Gems ported to Spinel and native packages for `spin`.
   - [spinel-pg](https://github.com/roundhouse-rb/spinel-pg) - PostgreSQL client (v3 wire protocol, SCRAM-SHA-256).
   - [spinel-redis](https://github.com/roundhouse-rb/spinel-redis) - Redis client, require-compatible with redis-rb.
   - [spinel-sqlite](https://github.com/yosefbennywidyo/spinel-sqlite) - SQLite, with a CRuby backend for parity.
+  - [Spinoff](https://github.com/rubyspins/spinoff) - Database toolkit with chainable queries, migrations and models for SQLite and PostgreSQL.
+  - [spin-cache](https://github.com/rubyspins/spin-cache) - Stores expiring values in a disposable SQLite cache.
+  - [spin-memo](https://github.com/rubyspins/spin-memo) - Keeps bounded, thread-safe caches in process memory.
 - **HTML, Markdown and images**
   - [spinel-nokogiri](https://github.com/roundhouse-rb/spinel-nokogiri) - Nokogiri: HTML parsing, CSS/XPath and serialization over libxml2.
   - [spinel-loofah](https://github.com/roundhouse-rb/spinel-loofah) - Loofah, the HTML sanitizer.
@@ -152,6 +161,8 @@ Gems ported to Spinel and native packages for `spin`.
   - [spinel-commonmarker](https://github.com/roundhouse-rb/spinel-commonmarker) - commonmarker over cmark-gfm.
   - [spinel-rqrcode](https://github.com/roundhouse-rb/spinel-rqrcode) - rqrcode, byte-identical QR output.
   - [spinel-ruby-vips](https://github.com/roundhouse-rb/spinel-ruby-vips) - ruby-vips: header reads, thumbnails and encoding over libvips.
+  - [spin-unfurl](https://github.com/rubyspins/spin-unfurl) - Extracts Open Graph metadata for link previews.
+  - [spin-sanitize](https://github.com/rubyspins/spin-sanitize) - Filters HTML using an allowlist of tags, attributes and links.
 - **CLI and terminal**
   - [spinel-thor](https://github.com/Sology/spinel-thor) - Thor.
   - [spinel-bubbletea](https://github.com/Sology/spinel-bubbletea) - bubbletea.
@@ -161,8 +172,26 @@ Gems ported to Spinel and native packages for `spin`.
   - [bcrypt-spinel](https://github.com/snails-rb/bcrypt-spinel) - OpenBSD bcrypt().
   - [spinel-aws-sdk-core](https://github.com/aristotelesbr/spinel-aws-sdk-core) - aws-sdk-core, with sigv4, eventstream and SSM siblings.
   - [spinel-jwt](https://github.com/ken3ypa/spinel-jwt) - JSON Web Token (RFC 7519) signing, verification, and claim validation (HS/RS/PS/ES).
+  - [spin-storage](https://github.com/rubyspins/spin-storage) - Streams files to local disk or S3-compatible storage.
+  - [spin-totp](https://github.com/rubyspins/spin-totp) - Generates and verifies time-based one-time passwords.
 - **Standard library surface**
   - [spinelkit](https://github.com/OriPekelman/spinelkit) - JSON, Git and Log shims for AOT-compiled apps.
+  - [spin-span](https://github.com/rubyspins/spin-span) - Combines time intervals without modifying Ruby core classes.
+  - [spin-zip](https://github.com/rubyspins/spin-zip) - Reads and writes ZIP archives.
+- **Jobs and application services**
+  - [spin-jobs](https://github.com/rubyspins/spin-jobs) - Runs background jobs stored in the same database transaction as application data.
+  - [spin-kick](https://github.com/rubyspins/spin-kick) - Queues background jobs in Redis.
+  - [spin-move](https://github.com/rubyspins/spin-move) - Organizes business operations around explicit success and failure results.
+  - [spin-dash](https://github.com/rubyspins/spin-dash) - Displays queue counts and failed jobs inside a Road application.
+  - [spin-out](https://github.com/rubyspins/spin-out) - Reports application errors to Sentry-compatible servers.
+  - [spin-cycle](https://github.com/rubyspins/spin-cycle) - Schedules recurring jobs across multiple worker processes.
+- **Messaging and live updates**
+  - [spin-webpush](https://github.com/rubyspins/spin-webpush) - Sends encrypted Web Push notifications with VAPID authentication.
+  - [spin-turbo](https://github.com/rubyspins/spin-turbo) - Delivers live HTML updates to Road applications with Turbo Streams.
+  - [spin-cast](https://github.com/rubyspins/spin-cast) - Broadcasts updates across Road processes using SQLite or PostgreSQL.
+  - [spin-mail](https://github.com/rubyspins/spin-mail) - Builds text and HTML email and delivers it over SMTP.
+  - [spin-cord](https://github.com/rubyspins/spin-cord) - Works with Discord messages, webhooks and slash commands.
+  - [spin-line](https://github.com/rubyspins/spin-line) - Supports LINE sign-in with state, nonce and PKCE checks.
 
 ## Developer tooling
 
@@ -173,6 +202,11 @@ Gems ported to Spinel and native packages for `spin`.
 - [asdf-spinel](https://github.com/jockofcode/asdf-spinel) - asdf plugin to install Spinel.
 - [app_bundler](https://github.com/jockofcode/app_bundler) - Packages a compiled binary into a macOS `.app` bundle.
 - [rubocop-spinelable](https://github.com/minishibakobo/rubocop-spinelable) - RuboCop plugin that reports, at its line, the Ruby code Spinel refuses to compile.
+- [spin-profiler](https://github.com/rubyspins/spin-profiler) - Profiles requests and database queries in Road and Spinoff applications.
+- [spin-spec](https://github.com/rubyspins/spin-spec) - Runs Ruby examples with describe, it and expectation matchers on CRuby and Spinel.
+- [spin-trap](https://github.com/rubyspins/spin-trap) - Stubs Net::HTTP requests in tests.
+- [spin-mill](https://github.com/rubyspins/spin-mill) - Builds test records from reusable factories.
+- [spin-fake](https://github.com/rubyspins/spin-fake) - Generates sample data for tests.
 
 ## Bridges and experiments
 
