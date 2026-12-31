@@ -69,7 +69,13 @@
 <b><a href="https://github.com/jockofcode/starlane_concordat">Starlane Concordat</a></b>: a BBS-door-style space trading sim, built with SDL on Spinel.
 </td>
 <td width="50%" valign="top">
-<h3><a href="#official">+60</a></h3>
+<a href="https://github.com/rubyspins/spin-campfire"><img src="assets/spin-campfire.png" alt="Two readers discussing a book in a Spin Campfire chat room"></a>
+<b><a href="https://github.com/rubyspins/spin-campfire">Spin Campfire</a></b> runs Campfire on <a href="https://github.com/rubyspins/spin-road">Spin Road</a>. The same Ruby code serves live chat on CRuby or as a native Spinel binary.
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<h3><a href="#official">More projects</a></h3>
 <p>web frameworks, ported gems, tooling, a <a href="https://github.com/OriPekelman/toy">transformer LM framework</a>, a <a href="https://github.com/kazuho/regexpinel">Regexp engine</a>…</p>
 </td>
 </tr>
@@ -129,6 +135,7 @@
 - [laburos](https://github.com/gramos/laburos) - Job finder that runs on a Raspberry Pi and sends e-mail reports.
 - [nix_utils](https://github.com/jockofcode/nix_utils) - Unix utilities rewritten in Ruby for Spinel.
 - [spinel-xlsx](https://github.com/ken3ypa/spinel-xlsx) - Pure-Ruby Excel (.xlsx) library and single-binary CLI (inspect, diff, textconv, convert, audit) with zero external C dependencies.
+- [Spin Campfire](https://github.com/rubyspins/spin-campfire) - Port of ONCE Campfire with live chat, file sharing and support for existing Rails Campfire SQLite data.
 
 ## Libraries
 
